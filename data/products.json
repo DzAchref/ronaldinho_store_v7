@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Air Jordan 1 High OG",
+    "brand": "Nike",
+    "price": 18500,
+    "badge": "new",
+    "inStock": true,
+    "img": "../assets/images/shoe1.jpg",
+    "description": "Iconic silhouette, premium leather construction.",
+    "sizes": { "39": true, "40": true, "41": true, "42": true, "43": false, "44": true, "45": false }
+  },
+  {
+    "id": 2,
+    "name": "Yeezy Boost 350 V2",
+    "brand": "Adidas",
+    "price": 22000,
+    "badge": "hot",
+    "inStock": true,
+    "img": "../assets/images/shoe2.jpg",
+    "description": "Primeknit upper, full-length Boost midsole.",
+    "sizes": { "40": true, "41": true, "42": false, "43": true, "44": false, "45": true }
+  },
+  {
+    "id": 3,
+    "name": "Nike Air Max 90",
+    "brand": "Nike",
+    "price": 15000,
+    "badge": "",
+    "inStock": true,
+    "img": "../assets/images/shoe3.jpg",
+    "description": "Classic Air cushioning, timeless street style.",
+    "sizes": { "38": true, "39": true, "40": true, "41": false, "42": true, "43": true }
+  },
+  {
+    "id": 4,
+    "name": "Dunk Low Retro",
+    "brand": "Nike",
+    "price": 16500,
+    "badge": "new",
+    "inStock": true,
+    "img": "../assets/images/shoe4.jpg",
+    "description": "Retro basketball DNA meets street culture.",
+    "sizes": { "40": false, "41": true, "42": true, "43": true, "44": false, "45": true }
+  },
+  {
+    "id": 5,
+    "name": "NMD R1 Primeblue",
+    "brand": "Adidas",
+    "price": 14000,
+    "badge": "",
+    "inStock": false,
+    "img": "../assets/images/shoe5.jpg",
+    "description": "Boost technology meets modern street aesthetic.",
+    "sizes": { "40": false, "41": false, "42": false, "43": false, "44": false }
+  },
+  {
+    "id": 6,
+    "name": "New Balance 550",
+    "brand": "New Balance",
+    "price": 13500,
+    "badge": "",
+    "inStock": true,
+    "img": "../assets/images/shoe6.jpg",
+    "description": "Court-inspired retro runner, refined comfort.",
+    "sizes": { "39": true, "40": true, "41": true, "42": true, "43": true, "44": false }
+  }
+]

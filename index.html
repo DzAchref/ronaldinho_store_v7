@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Ronaldinho Store DZ — Chaussures & Sneakers Authentiques en Algérie</title>
+<meta name="description" content="Boutique de chaussures et sneakers authentiques en Algérie. Nike, Adidas, New Balance — livraison partout en Algérie. Paiement à la livraison.">
+<meta name="keywords" content="chaussures algerie, sneakers algerie, nike algerie, adidas algerie, boutique chaussures dz, ronaldinho store">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Ronaldinho Store DZ — Sneakers Authentiques">
+<meta property="og:description" content="Nike, Adidas, New Balance et plus — livraison partout en Algérie. Paiement à la livraison.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ronaldinho-store.zehir-mohamedachref.workers.dev/">
+<meta property="og:image" content="https://ronaldinho-store.zehir-mohamedachref.workers.dev/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👟</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a href="index.html" class="logo-wrap">
+    <div class="logo-icon">🛍️</div>
+    <div class="logo-text">
+      <div class="logo-name">RONALDINHO STORE <span>DZ</span></div>
+      <div class="logo-sub">Premium Football Boots</div>
+    </div>
+  </a>
+  <nav>
+    <a href="#featured">Featured</a>
+    <a href="#playlists">Collections</a>
+    <a href="#collection">All Products</a>
+    <a href="#policies">Delivery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="https://instagram.com/ronaldinho_store10" target="_blank" rel="noopener noreferrer" class="btn-nav">📸 Follow</a>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Welcome to Excellence</span>
+    <h1 class="hero-title">
+      Step Into<br>
+      <span class="gold">Greatness.</span>
+    </h1>
+    <p class="hero-desc">Authentic sneakers from the world's top brands. Quality, style, and fast delivery across Algeria.</p>
+
+    <!-- HERO SEARCH -->
+    <div class="hero-search-wrap">
+      <span class="hero-search-icon">🔍</span>
+      <input type="text" class="hero-search" id="hero-search"
+        placeholder="Search by name, brand, year..." autocomplete="off">
+      <button class="hero-search-btn" onclick="searchProducts(document.getElementById('hero-search').value)">Search</button>
+    </div>
+
+    <div class="hero-cta" style="margin-top:28px;">
+      <a href="#collection" class="btn-primary">Shop Now</a>
+      <a href="#playlists" class="btn-ghost">Browse Collections</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="hero-stat-num">500+</span><span class="hero-stat-label">Happy Customers</span></div>
+      <div class="hero-stat"><span class="hero-stat-num">100%</span><span class="hero-stat-label">Authentic</span></div>
+      <div class="hero-stat"><span class="hero-stat-num">24/7</span><span class="hero-stat-label">Support</span></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card-float"></div>
+    <div class="hero-card-float"></div>
+    <div class="hero-card-float"></div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-section">
+  <div class="section-header reveal">
+    <h2 class="section-title">Why Choose Us</h2>
+    <p class="section-sub">Premium service. Authentic products. Guaranteed.</p>
+  </div>
+  <div class="why-grid reveal">
+    <div class="why-card"><div class="why-icon">🏆</div><div class="why-title">100% Authentic</div><p class="why-desc">All products sourced directly from authorized distributors</p></div>
+    <div class="why-card"><div class="why-icon">⚡</div><div class="why-title">Fast Delivery</div><p class="why-desc">Quick and reliable delivery across all 48 wilayas with tracking</p></div>
+    <div class="why-card"><div class="why-icon">📈</div><div class="why-title">Best Prices</div><p class="why-desc">Competitive pricing with cash on delivery available</p></div>
+  </div>
+</section>
+
+<!-- FEATURED -->
+<section class="featured-section" id="featured">
+  <div class="section-header reveal">
+    <h2 class="section-title">Featured Collection</h2>
+    <p class="section-sub">Exclusive picks for elite performance</p>
+  </div>
+  <div id="featured-wrap" class="reveal"></div>
+</section>
+
+<!-- PLAYLISTS / COLLECTIONS -->
+<section class="playlists-section" id="playlists">
+  <div class="section-header reveal">
+    <h2 class="section-title">Collections</h2>
+    <p class="section-sub">Browse by brand, year, or style</p>
+  </div>
+  <div class="playlists-grid reveal" id="playlists-wrap"></div>
+</section>
+
+<!-- ALL PRODUCTS -->
+<section class="collection-section" id="collection">
+  <div class="collection-header">
+    <div class="collection-title-wrap reveal">
+      <h2 class="collection-main-title" id="collection-title">All Products</h2>
+      <p class="collection-main-sub" id="collection-sub">Browse the full collection</p>
+    </div>
+  </div>
+
+  <!-- Section Tabs -->
+  <div class="section-tabs reveal">
+    <button class="section-tab active" data-section="all" onclick="showSection('all',this)">
+      📋 All Products
+    </button>
+    <button class="section-tab" data-section="featured" onclick="showSection('featured',this)">
+      ⭐ Featured
+    </button>
+    <div id="playlist-tabs-wrap" style="display:contents;"></div>
+    <!-- Filter pills -->
+    <div style="margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+      <button class="filter-btn active" onclick="filterProducts('all',this)">All</button>
+      <button class="filter-btn" onclick="filterProducts('available',this)">In Stock</button>
+      <button class="filter-btn" onclick="filterProducts('sold',this)">Sold Out</button>
+      <input type="text" class="filter-search" id="filter-search-input"
+        placeholder="🔍 Search..." oninput="searchProducts(this.value)">
+    </div>
+  </div>
+
+  <div class="product-grid" id="product-grid"></div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="ig-section" id="instagram">
+  <div class="section-header reveal">
+    <h2 class="section-title">Follow Us on Instagram</h2>
+    <p class="section-sub">@ronaldinho_store10 — New drops, restocks and behind the scenes</p>
+  </div>
+  <div style="text-align:center;padding:20px 0 40px;">
+    <a href="https://instagram.com/ronaldinho_store10" target="_blank" rel="noopener noreferrer" class="btn-primary" style="font-size:16px;padding:16px 40px;">
+      📸 @ronaldinho_store10
+    </a>
+  </div>
+</section>
+
+
+<!-- POLICIES & DELIVERY PRICES -->
+<section class="policies-section" id="policies">
+  <div class="section-header reveal">
+    <h2 class="section-title">Delivery & Policies</h2>
+    <p class="section-sub">Shipping prices, returns and order policies</p>
+  </div>
+
+  <!-- Delivery Prices Card -->
+  <div class="delivery-prices-card reveal">
+    <div class="delivery-prices-title">🚚 Delivery Prices</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;">
+      <div class="dprice-zone">
+        <div class="dprice-zone-name">📍 Algiers Delivery</div>
+        <div class="dprice-rows">
+          <div class="dprice-row">
+            <span class="dprice-row-label">Home delivery</span>
+            <span class="dprice-row-price">500 DA</span>
+          </div>
+        </div>
+      </div>
+      <div class="dprice-zone">
+        <div class="dprice-zone-name">🗺️ Outside Algiers</div>
+        <div class="dprice-rows">
+          <div class="dprice-row">
+            <span class="dprice-row-label">Yalidine (relay point)</span>
+            <span class="dprice-row-price">600 DA</span>
+          </div>
+          <div class="dprice-row">
+            <span class="dprice-row-label">Home delivery</span>
+            <span class="dprice-row-price">850 — 1 000 DA</span>
+          </div>
+        </div>
+      </div>
+      <div class="dprice-zone">
+        <div class="dprice-zone-name">🏜️ Southern Wilayas</div>
+        <div class="dprice-rows">
+          <div class="dprice-row">
+            <span class="dprice-row-label">Yalidine (relay point)</span>
+            <span class="dprice-row-price">900 DA</span>
+          </div>
+          <div class="dprice-row">
+            <span class="dprice-row-label">Home delivery</span>
+            <span class="dprice-row-price">1 200 DA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Policy Cards -->
+  <div class="policies-grid reveal">
+    <div class="policy-card">
+      <span class="policy-icon">🔄</span>
+      <div class="policy-title">Exchange</div>
+      <p class="policy-body">Possible within <strong>48 hours maximum</strong> after receiving your order. Contact us via WhatsApp or Instagram.</p>
+    </div>
+    <div class="policy-card">
+      <span class="policy-icon">❌</span>
+      <div class="policy-title">Refunds</div>
+      <p class="policy-body"><strong>Not available.</strong> We do not offer refunds. If there's an issue, an exchange may be arranged under applicable conditions.</p>
+    </div>
+    <div class="policy-card">
+      <span class="policy-icon">✅</span>
+      <div class="policy-title">Verification</div>
+      <p class="policy-body">Always <strong>inspect your package before paying</strong> the delivery person. The <strong>"Authorized Opening"</strong> option is already enabled on every shipment.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-grid">
+    <div>
+      <div class="f-logo-wrap">
+        <div class="f-logo-icon">🛍️</div>
+        <div><div class="f-logo-name">RONALDINHO STORE <span>DZ</span></div><div class="f-logo-sub">Premium Football Boots</div></div>
+      </div>
+      <p class="f-tagline">Your trusted destination for authentic football boots in Algeria.</p>
+    </div>
+    <div>
+      <div class="f-col-title">Quick Links</div>
+      <ul class="f-links">
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#playlists">Collections</a></li>
+        <li><a href="#collection">Shop All</a></li>
+        <li><a href="#policies">Delivery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="f-col-title">Support</div>
+      <ul class="f-links">
+        <li><a href="#policies">FAQ</a></li>
+        <li><a href="#policies">Shipping Info</a></li>
+        <li><a href="https://wa.me/213552340394" id="footer-wa" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 Ronaldinho Store DZ. All rights reserved.</span>
+    <div class="footer-socials">
+      <a class="social-btn" href="https://instagram.com/ronaldinho_store10" target="_blank" rel="noopener noreferrer">📸</a>
+      <a class="social-btn" id="footer-wa-icon" href="https://wa.me/213552340394" target="_blank" rel="noopener noreferrer">💬</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" id="wa-float-btn" href="#" target="_blank">💬</a>
+
+<!-- PRODUCT MODAL -->
+<div class="modal-backdrop" id="product-modal-backdrop">
+  <div class="product-modal" id="modal-content" style="position:relative;"></div>
+</div>
+
+<div class="toast" id="toast"><span id="toast-msg"></span></div>
+
+<script src="js/db.js"></script>
+<script src="js/store.js"></script>
+<script>
+// inject playlist tabs into section-tabs after load
+document.addEventListener('DOMContentLoaded',()=>{
+  const wrap=document.getElementById('playlist-tabs-wrap');
+  if(!wrap) return;
+  DB.getPlaylists().forEach(pl=>{
+    const btn=document.createElement('button');
+    btn.className='section-tab';
+    btn.dataset.section=pl.id;
+    btn.innerHTML=`${pl.emoji} ${pl.name}`;
+    btn.onclick=()=>showPlaylist(pl.id);
+    wrap.appendChild(btn);
+  });
+});
+</script>
+
+<noscript>
+  <div style="position:fixed;inset:0;background:#0A0800;display:flex;align-items:center;justify-content:center;z-index:9999;flex-direction:column;gap:16px;padding:24px;text-align:center;">
+    <div style="font-size:48px;">👟</div>
+    <div style="font-family:sans-serif;font-size:20px;color:#F5B430;font-weight:bold;">RONALDINHO STORE DZ</div>
+    <div style="font-family:sans-serif;font-size:15px;color:#888;max-width:360px;line-height:1.6;">
+      This store requires JavaScript to work.<br>
+      Please enable JavaScript in your browser settings.
+    </div>
+    <a href="https://wa.me/213552340394" style="background:#25D366;color:#fff;padding:12px 28px;border-radius:30px;font-family:sans-serif;font-size:14px;font-weight:600;text-decoration:none;">
+      💬 Order via WhatsApp directly
+    </a>
+  </div>
+</noscript>
+
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top"
+  style="position:fixed;bottom:90px;right:24px;z-index:400;width:44px;height:44px;border-radius:50%;
+  background:#F5B430;color:#000;border:none;font-size:18px;cursor:pointer;
+  display:none;align-items:center;justify-content:center;font-weight:bold;
+  box-shadow:0 4px 16px rgba(0,0,0,0.4);transition:all 0.2s;">↑</button>
+<script>
+  const btt=document.getElementById('back-to-top');
+  window.addEventListener('scroll',()=>{
+    btt.style.display=window.scrollY>400?'flex':'none';
+  });
+</script>
+</body>
+</html>
